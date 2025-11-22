@@ -143,6 +143,7 @@ void print_match(char* line, grep_flags flags, regex_t* regexs, int regex_count,
     if (line[strlen(line) - 1] != '\n') printf("\n");
   }
 }
+
 void process_files(grep_flags flags, char* patterns[], int pattern_count,
                    char* files[], int file_count) {
   if (pattern_count == 0) return;
